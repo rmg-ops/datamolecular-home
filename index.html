@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DataMolecular</title>
+<style>
+:root{--blue:#071b4d;--deep:#04102e;--gold:#e8b84b;--silver:#d7dee8;--pink:#ff7ac8;--ink:#eef3fb;--mut:#aebbd2}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--deep);color:var(--ink)}
+.staging{background:#f5c518;color:#111;text-align:center;font-weight:800;letter-spacing:.12em;padding:.55rem;font-size:.8rem}
+nav{display:flex;gap:1.4rem;align-items:center;padding:1rem clamp(1rem,5vw,4rem);background:rgba(4,16,46,.92);position:sticky;top:0;z-index:5}
+nav b{font-size:1.15rem;margin-right:auto}nav a{color:var(--silver);text-decoration:none;font-weight:650}nav a:hover{color:var(--gold)}
+.hero{min-height:82vh;display:grid;align-items:end;padding:clamp(2rem,7vw,6rem);background:linear-gradient(90deg,rgba(4,16,46,.88),rgba(4,16,46,.25) 62%,transparent),url('../assets/helix-final-proof.webp') center/cover}
+.hero h1{font-size:clamp(2.6rem,7vw,6rem);line-height:.98;margin:.2rem 0;max-width:10ch}.hero p{font-size:clamp(1.05rem,2vw,1.35rem);color:var(--silver);max-width:38rem}
+.kicker{color:var(--pink);font-weight:800;letter-spacing:.16em;text-transform:uppercase}.cta{display:inline-block;background:var(--gold);color:#171106;font-weight:850;padding:.95rem 1.35rem;border-radius:999px;text-decoration:none}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:#26365f}.strip div{background:#081a42;padding:1.3rem}.strip strong{display:block;font-size:1.65rem;color:white}.strip span{color:var(--mut);font-size:.9rem}
+section{padding:clamp(3rem,7vw,6rem)}h2{font-size:clamp(2rem,5vw,3.6rem);margin:.2rem 0 1rem}.lead{color:var(--mut);font-size:1.12rem;max-width:48rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:2rem}.card{background:linear-gradient(160deg,#0b2458,#071638);border:1px solid #263f78;border-radius:22px;padding:1.4rem}.icon{font-size:2rem}.card h3{margin:.7rem 0 .4rem}.card p{color:var(--mut);line-height:1.55}.card a{color:var(--gold);font-weight:750;text-decoration:none}
+.doors{background:linear-gradient(180deg,rgba(4,16,46,.9),rgba(4,16,46,.78) 45%,rgba(4,16,46,.94)),url('../assets/helix-two-waves-v3-landscape.webp') center/cover}
+.mean{background:radial-gradient(circle at 85% 10%,#173b86,transparent 36%),#061536}.tags{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2rem}.tags span{border:1px solid #3b5b9d;border-radius:999px;padding:.65rem 1rem;background:rgba(255,255,255,.04)}
+.collage{position:relative;max-width:56rem;margin:2.5rem 0 0}.collage img{display:block;width:72%;border-radius:24px}.collage img:last-child{width:46%;margin:-18% 0 0 auto;box-shadow:0 24px 70px rgba(0,0,0,.55)}
+.shop{background:#0a0f1d}.banner{background:#f5c518;color:#111;font-weight:900;text-align:center;padding:1rem;border-radius:14px;font-size:clamp(1rem,2.4vw,1.4rem)}
+.shop img{width:100%;border-radius:24px;margin-top:1.4rem;display:block}.hint{color:var(--mut);text-align:center;font-size:1.05rem}
+footer{padding:2rem clamp(1rem,5vw,4rem);color:var(--mut);border-top:1px solid #26365f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media(max-width:650px){nav{gap:.8rem;font-size:.9rem}.hero{min-height:72vh}}
+</style></head><body>
+<div class="staging">INTERNAL STAGING — NOT LIVE</div>
+<nav><b>DataMolecular™</b><a href="#home">Home</a><a href="#mean">What’s it Mean?</a><a href="#dropshop">The DropShop 🚧</a></nav>
+<header class="hero" id="home"><div><div class="kicker">Harmonic Fundamental Physics Unites.</div><h1>Computing Done Right.</h1><p>Measured storage and serving results, proven on the customer’s own metering. Outputs only. No adjectives doing the work of numbers.</p><a class="cta" href="https://pilot.datamolecular.com">Start a seven-day pilot</a></div></header>
+<div class="strip">
+<div><strong>50,014.3158:1</strong><span>Baseline store · integrity 441/441</span></div>
+<div><strong>1,572,864:1</strong><span>Layered lattice build · repeated test runs</span></div>
+<div><strong>137.3×</strong><span>Data served on 7% less total charge · identical 1,560.0-second window</span></div>
+<div><strong>99.32% less</strong><span>Charge per unit of work · matched-work basis</span></div>
+</div>
+<section class="doors"><div class="kicker">Home</div><h2>Current doors. Coming doors.</h2><p class="lead">Each product carries its own door. Live means live; construction means construction.</p>
+<div class="grid">
+<article class="card"><div class="icon">⚡</div><h3>IoT-EFR</h3><p>Energy results measured where the work happens. Seven-day pilots, proven on your own metering.</p><a href="https://pilot.datamolecular.com">Enter the pilot →</a></article>
+<article class="card"><div class="icon">🚪</div><h3>Ted’s Office</h3><p>T.E.D.™ takes your data and returns it right. Free test: 1,000,000 of your own data points.</p><a href="#dropshop">Find the door →</a></article>
+<article class="card"><div class="icon">🗄️</div><h3>Cache’sVault</h3><p>Layered storage measured at 911,805.2174:1 in repeated test runs.</p><a href="https://pilot.datamolecular.com/calculator">Run the calculator →</a></article>
+<article class="card"><div class="icon">🧠</div><h3>VFRAM™</h3><p>Storage and serving as a system, licensed by measured result — not by promise.</p><a href="https://pilot.datamolecular.com">See the pilot →</a></article>
+<article class="card"><div class="icon">🔊</div><h3>PasteRead™</h3><p>Paste text. Press one button. Hear it read aloud. No account, no retention.</p><a href="https://pasteread.ca">Open PasteRead™ →</a></article>
+<article class="card"><div class="icon">🧹</div><h3>Clean Exit File</h3><p>A clean, complete exit package, ready to use on download.</p><a href="#mean">What’s it mean? →</a></article>
+<article class="card"><div class="icon">🕶️</div><h3>Shadowbox</h3><p>An in-page telemetry scrambler, stated exactly as that.</p><a href="#dropshop">Under construction →</a></article>
+</div></section>
+<section class="mean" id="mean"><div class="kicker">What’s it Mean?</div><h2>The depth door.</h2><p class="lead">The systems, the projected capabilities, the advances in other fields — and the man behind them. Bob’s words land here at his edit pass; nothing is invented in his name.</p>
+<div class="tags"><span>DataMolecularOS</span><span>DMNV2</span><span>Wavefield Computation / SSOS</span><span>THESIS-39</span><span>AetheriumOS</span><span>AGI</span><span>Physical systems</span><span>Virtual systems</span><span>Combinations</span><span>Metamaterials Cookbook</span><span>Manifesto</span><span>Promise to Humanity</span><span>About Me</span><span>Contact: RMG@DataMolecular.com</span></div>
+<div class="collage"><img src="../assets/triad-background.webp" alt="Three luminous strands rising in an open spiral" loading="lazy"><img src="../assets/dwight-monad.webp" alt="Two strands winding together and closing into one ring" loading="lazy"></div></section>
+<section class="shop" id="dropshop"><div class="banner">Active construction site. PPE required at all times including 🥾🦺🚭</div>
+<h2>The DropShop 🚧</h2><p class="lead">An enormous build, still going up. Snippet hints only — what it may be as a whole, and nothing more. One door stands apart from the administration, behind the tape. Whatever was in there got out.</p>
+<img src="../assets/dropshop-teds-door-realistic.webp" alt="The DropShop under construction, with Ted’s Office door clawed and cracked behind caution tape">
+<p class="hint">🌀 &nbsp; 🔐 &nbsp; ⚡ &nbsp; ❓ &nbsp; 🗝️</p></section>
+<footer><span>DataMolecular™ · 1555585 B.C. LTD.</span><span>Trade secret · Patent pending CA 3284669</span><span>RMG@DataMolecular.com</span></footer>
+</body></html>

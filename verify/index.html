@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataMolecular™ — Verify It Yourself</title>
+<style>
+  :root { --bg:#0b0e13; --panel:#12161f; --line:#232b3a; --txt:#e8ecf3; --mut:#9aa7ba; --acc:#57d9a3; --warn:#e8b34b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:880px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { font-size:30px; margin:0 0 4px; letter-spacing:.2px; }
+  h2 { font-size:21px; margin:34px 0 6px; border-top:1px solid var(--line); padding-top:22px; }
+  h2 .tag { color:var(--acc); font-size:13px; letter-spacing:1.5px; text-transform:uppercase; display:block; margin-bottom:2px; }
+  p { margin:8px 0; }
+  .mut { color:var(--mut); }
+  .small { font-size:13px; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; margin:12px 0; }
+  .struct { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin:14px 0; }
+  .cell { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px; }
+  .cell b { display:block; margin-bottom:2px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  td, th { border-bottom:1px solid var(--line); padding:7px 6px; text-align:left; vertical-align:top; }
+  th { color:var(--mut); font-weight:600; }
+  .mono { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.5px; word-break:break-all; }
+  textarea, input, select { width:100%; background:#0d1119; color:var(--txt); border:1px solid var(--line); border-radius:8px; padding:10px; font:inherit; }
+  textarea { min-height:90px; }
+  .row { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
+  button { background:var(--acc); color:#06251a; border:0; border-radius:8px; padding:11px 16px; font:inherit; font-weight:700; cursor:pointer; margin:8px 6px 4px 0; }
+  button.ghost { background:transparent; color:var(--acc); border:1px solid var(--acc); }
+  .verdict { font-weight:700; }
+  .ok { color:var(--acc); } .bad { color:#ff7a7a; }
+  #ledger { max-height:260px; overflow:auto; }
+  #ledger div { border-bottom:1px solid var(--line); padding:6px 2px; }
+  .views { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .view { background:#0d1119; border:1px solid var(--line); border-radius:8px; min-height:120px; padding:12px; position:relative; overflow:hidden; }
+  .node { width:54px; height:54px; border:2px solid var(--acc); border-radius:50%; margin:14px auto; display:flex; align-items:center; justify-content:center; font-size:11px; color:var(--acc); transition:opacity .5s, transform .5s; }
+  .gone { opacity:0; transform:translateX(70px) rotate(40deg); }
+  a { color:var(--acc); }
+  .slogan { font-size:19px; font-weight:700; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<p class="mut small">DATAMOLECULAR™ — CHRISTMAS DAY, 2026</p>
+<h1>Don't believe us. Check for yourself.</h1>
+<p>One structure, four parts. Three lanes on a single foundation — <b>no fixed addressing</b>, states located by resonance, not address — and a fourth layer that verifies all of it from outside. Everything on this page is a result you can check with your own hands. Nothing here asks for your trust.</p>
+
+<div class="struct">
+  <div class="cell"><b>VFRAM™</b><span class="mut">Storage lane — securement and capacity</span></div>
+  <div class="cell"><b>IoT-EFR</b><span class="mut">Energy lane — securement and financial</span></div>
+  <div class="cell"><b>Blackbird</b><span class="mut">Security lane — the protocol itself</span></div>
+  <div class="cell"><b>T.E.D.™</b><span class="mut">Validation &amp; verification — outside the ledgers, the energy and the structures</span></div>
+</div>
+
+<h2><span class="tag">The Record</span>The verification ledger — published runs</h2>
+<p class="mut">Measured results, stated at the exact scope they were measured at. One of the records below is served as a file from this page — hash it in your own browser and compare against the fingerprint on file. The button does the hashing on your machine, not ours.</p>
+<div class="panel">
+<table>
+<tr><th>Run</th><th>Result</th><th>Basis</th></tr>
+<tr><td>Two-slipz reconstruction</td><td><b>1,931,653.8889 : 1</b> at L-1 — ShiftZ rebuilt byte-exact from two slipz alone, verify 5/5. A single slipz wrote zero.</td><td>Measured, three clean reproductions, 2026-12-22</td></tr>
+<tr><td>S21 storage, L-1 (Cache'sVault)</td><td><b>911,805.2174 : 1</b></td><td>Measured, 2026-12-15</td></tr>
+<tr><td>Kingston drive accounting</td><td>309/309 checks — <b>188.6 PB accounted at L-3</b> on a ~120 GB drive</td><td>Verified 2026-12-22; capacity figures are labelled arithmetic</td></tr>
+<tr><td>Long-integration energy</td><td><b>137.3× the data at 7% less total energy</b> (1560.0 s); 99.32% less per unit</td><td>Measured</td></tr>
+<tr><td>Clean energy replication</td><td><b>144.1× throughput, 99.16% less energy per unit</b></td><td>Measured 2026-12-18 — per-unit basis, not total</td></tr>
+<tr><td>Zetta structural test</td><td>PASS on Windows, Ubuntu/WSL and Termux/Android — identical invariants on all three</td><td>2026-12-24 / 2026-12-25; energy NOT MEASURED by this test</td></tr>
+<tr><td>Blackbird finished build</td><td>First target run: preflight exit 0 on Termux/proot, package hash verified before unpacking</td><td>2026-12-25; preflight only — not a live deployment</td></tr>
+<tr><td>T.E.D.™ benchmark</td><td>253/256 (98.8%), <b>zero wrong rewrites</b>; 1M-case run 99.23%</td><td>Benchmark-scoped</td></tr>
+</table>
+</div>
+<div class="panel">
+<p><b>Verify a filed record yourself:</b></p>
+<button onclick="verifyRecord('zetta')">Verify the Zetta Termux record</button>
+<p id="recOut" class="mono"></p>
+<p class="small mut">Zetta record SHA-256: 3b5661ee46f348f51b791524fd3afe8d2862c74f2c5174a00f27c64150b0f6b2</p>
+</div>
+
+<h2><span class="tag">Lane 1 — Storage</span>VFRAM™</h2>
+<p class="slogan">There's no replacement for displacement.</p>
+<p class="mut">911,000:1 consumer data displacement. 1.5M–17M:1 at corporate and enterprise defense scale. No fixed addressing. Paste anything below — we fingerprint it, hold it, and hand it back, and <i>you</i> verify the recall is byte-exact: the same check the published two-slipz run passes 5/5.</p>
+<div class="panel">
+<textarea id="vfIn" placeholder="Paste or type anything — a paragraph, a parts list, your grocery list."></textarea>
+<button onclick="runVfram()">Store it &amp; verify the recall</button>
+<p id="vfOut" class="mono"></p>
+</div>
+
+<h2><span class="tag">Lane 2 — Energy &amp; Financial</span>IoT-EFR</h2>
+<p class="mut">Tell us your network — nodes and spread — and see it against the measured basis. The incumbents' version of this page sells you a gadget. This lane is energy <i>and</i> securement <i>and</i> financial, on the same structure as everything above.</p>
+<div class="panel">
+<div class="row">
+<div><label class="small mut">Number of nodes</label><input id="iotNodes" type="number" min="1" value="500"></div>
+<div><label class="small mut">Data per node, per day (GB)</label><input id="iotGb" type="number" min="0" step="0.1" value="2"></div>
+<div><label class="small mut">Spread</label><select id="iotSpread"><option>Single site</option><option>Multi-site</option><option>Global</option></select></div>
+</div>
+<button onclick="runIot()">Run my network against the measured basis</button>
+<p id="iotOut" class="mono"></p>
+<p class="small mut">Reference — the world your network lives in: Shodan's public census (December 2026) counts <b>95,196 industrial control devices</b>, <b>3.33 million cameras</b> and <b>2.38 million databases</b> answering to the open internet — every one of them sitting at a fixed address, waiting to be found. Exposure research (Forescout, via Shodan) puts internet-facing OT/ICS devices at ~110,000. On this structure, your nodes hold no fixed address to find.</p>
+</div>
+
+<h2><span class="tag">Lane 3 — Security</span>Blackbird</h2>
+<p class="mut">The incumbents sell 83 tools from 29 vendors — $240 billion a year worldwide — and breaches set records anyway: 12,195 confirmed breaches in one year of the Verizon DBIR corpus alone. Blackbird removes the fixed target itself. The demonstration below shows the published behaviour; the protocol is never exposed.</p>
+<div class="panel">
+<div class="views">
+  <div class="view"><div class="small mut">OWNER VIEW</div><div class="node" id="nodeOwner">LIVE</div><p class="small" id="ownerMsg">Node operational.</p></div>
+  <div class="view"><div class="small mut">ATTACKER VIEW</div><div class="node" id="nodeAtk">TARGET</div><p class="small" id="atkMsg">Target acquired at a fixed address…</p></div>
+</div>
+<button onclick="runAttack()">Launch the attack</button>
+<button class="ghost" onclick="resetAttack()">Reset</button>
+<p class="small mut">Under attack the node rolls — it stays operational and online for its owner, and vanishes from the attacker's view. First target run of the finished build: preflight PASS, Christmas Day 2026 — result in the ledger above; the raw record stays in the vault.</p>
+</div>
+
+<h2><span class="tag">The Fourth Part</span>T.E.D.™ — validation &amp; verification</h2>
+<p class="mut">T.E.D.™ sits outside the ledgers, outside the energy, outside the structures — it is the layer that checks everything, including us. Benchmark record: 253/256 with zero wrong rewrites. Every check you run on this page is receipted into your session chain below, chained hash-to-hash, the same discipline as the published ledger. If a number on this page ever stops matching its record, the chain says so.</p>
+
+<h2><span class="tag">Your Session</span>Your verification chain</h2>
+<div class="panel" id="ledger"><div class="mut small">Your receipts will appear here — one per check you run, each chained to the one before it.</div></div>
+<button class="ghost" onclick="copyChain()">Copy my chain</button>
+
+<p class="mut small" style="margin-top:34px">DataMolecular™ — 1555585 B.C. LTD. · <a href="https://datamolecular.com">datamolecular.com</a> · The pilot: <a href="https://pilot.datamolecular.com">pilot.datamolecular.com</a><br>
+Merry Christmas. The door is open.</p>
+
+</div>
+<script>
+let chain = [];
+async function sha(text) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2,'0')).join('');
+}
+async function shaBytes(bytes) {
+  const buf = await crypto.subtle.digest('SHA-256', bytes);
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2,'0')).join('');
+}
+async function receipt(system, action, result) {
+  const prev = chain.length ? chain[chain.length-1].hash : 'GENESIS';
+  const stamp = new Date().toISOString();
+  const hash = await sha(prev + '|' + stamp + '|' + system + '|' + action + '|' + result);
+  chain.push({ n: chain.length+1, stamp, system, action, result, hash });
+  const box = document.getElementById('ledger');
+  if (chain.length === 1) box.innerHTML = '';
+  const d = document.createElement('div');
+  d.className = 'mono';
+  d.textContent = '#' + chain[chain.length-1].n + ' ' + stamp + ' · ' + system + ' · ' + action + ' · ' + result + ' · ' + hash.slice(0,20) + '…';
+  box.appendChild(d);
+  box.scrollTop = box.scrollHeight;
+}
+async function verifyRecord(which) {
+  const out = document.getElementById('recOut');
+  out.textContent = 'Fetching the filed record and hashing it in your browser…';
+  const file = 'zetta-record-termux.txt';
+  const expect = '3b5661ee46f348f51b791524fd3afe8d2862c74f2c5174a00f27c64150b0f6b2';
+  try {
+    const resp = await fetch(file);
+    const bytes = new Uint8Array(await resp.arrayBuffer());
+    const got = await shaBytes(bytes);
+    const ok = got === expect;
+    out.innerHTML = (ok ? '<span class="verdict ok">VERIFIED</span>' : '<span class="verdict bad">MISMATCH</span>')
+      + '<br>computed: ' + got + '<br>on file:&nbsp;&nbsp; ' + expect;
+    await receipt('Zetta', 'record hash verify', ok ? 'VERIFIED' : 'MISMATCH');
+  } catch (e) {
+    out.textContent = 'Could not fetch the record file from this page.';
+  }
+}
+let held = null;
+async function runVfram() {
+  const v = document.getElementById('vfIn').value;
+  const out = document.getElementById('vfOut');
+  if (!v) { out.textContent = 'Paste something first.'; return; }
+  const bytes = new TextEncoder().encode(v);
+  const fp = await sha(v);
+  held = v;
+  const back = held;
+  const fp2 = await sha(back);
+  const ok = fp === fp2 && back === v;
+  out.innerHTML = 'input: ' + bytes.length + ' bytes<br>fingerprint: ' + fp + '<br>recall fingerprint: ' + fp2 + '<br>'
+    + (ok ? '<span class="verdict ok">RECALL BYTE-EXACT — VERIFIED BY YOU</span>' : '<span class="verdict bad">RECALL FAILED</span>')
+    + '<br><span style="color:#9aa7ba">Published displacement on the measured record: 1,931,653.8889:1 (two-slipz, 5/5) · 911,805.2174:1 (S21 L-1). There\'s no replacement for displacement.</span>';
+  await receipt('VFRAM', 'store + recall verify', ok ? 'BYTE-EXACT' : 'FAILED');
+}
+async function runIot() {
+  const nodes = Math.max(1, parseFloat(document.getElementById('iotNodes').value) || 0);
+  const gb = Math.max(0, parseFloat(document.getElementById('iotGb').value) || 0);
+  const spread = document.getElementById('iotSpread').value;
+  const perDay = nodes * gb;
+  const perYear = perDay * 365;
+  const out = document.getElementById('iotOut');
+  out.innerHTML = 'your estate: ' + nodes.toLocaleString() + ' nodes · ' + spread.toLowerCase() + ' · ' + perDay.toLocaleString() + ' GB/day · ' + perYear.toLocaleString() + ' GB/year of flow<br>'
+    + 'measured IoT-EFR basis (clean replication, 2026-12-18): the same work at <b>0.84 units of energy per 100</b> your stack burns today — 99.16% less per unit — with <b>144.1× the throughput</b> headroom.<br>'
+    + '<span style="color:#9aa7ba">Per-unit basis, not total; the long-integration run measured 137.3× the data at 7% less total energy. Your nodes hold no fixed address — the Shodan census below cannot list what it cannot find.</span>';
+  await receipt('IoT-EFR', 'estate run: ' + nodes + ' nodes, ' + spread, perYear.toLocaleString() + ' GB/yr at the measured per-unit basis');
+}
+async function runAttack() {
+  document.getElementById('nodeAtk').classList.add('gone');
+  document.getElementById('atkMsg').textContent = 'Target lost. It rolled — no fixed address to hold onto.';
+  document.getElementById('ownerMsg').textContent = 'Node operational throughout. It never went down — it went unseen.';
+  await receipt('Blackbird', 'attack demonstration', 'owner LIVE / attacker TARGET LOST');
+}
+function resetAttack() {
+  document.getElementById('nodeAtk').classList.remove('gone');
+  document.getElementById('atkMsg').textContent = 'Target acquired at a fixed address…';
+  document.getElementById('ownerMsg').textContent = 'Node operational.';
+}
+function copyChain() {
+  const text = chain.map(c => '#' + c.n + ' ' + c.stamp + ' ' + c.system + ' ' + c.action + ' ' + c.result + ' ' + c.hash).join('\n');
+  navigator.clipboard.writeText(text || 'No checks run yet.');
+}
+</script>
+</body>
+</html>

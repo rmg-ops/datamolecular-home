@@ -1,0 +1,36 @@
+ZETTA TERMUX RECORD
+date: 2026-12-25T10:12:37-07:00
+uname: Linux localhost 5.4.254-qgki-28582291-abG990W2VLSCGYA1 #1 SMP PREEMPT Mon Jan 6 22:13:47 KST 2025 aarch64 Android
+compiler: clang version 21.1.8
+source sha256: f07da0b585a9f53f990f4fcf2e832408badccaf5a874216a76e3bf4a3771ec54
+binary sha256: 524fd1725bc7e7787b3c939f21715490b85fba00b6c1de1bff431a3fa044e8dd
+== test output ==
+ZETTA-CLASS STRUCTURAL VERIFICATION TEST
+Spec: ZETTA-VERIFICATION-SPEC.md (2026-12-24)
+Header parameters: basis 369.369369 deg, closure 360.000000 deg, chambers 27, cycles 36936
+Coupling c = 0.369369369^3 = 0.050394441 (computed from the basis constant)
+
+M-3 RESIDUE AND DRIFT (computed from the basis constant):
+  plateau  = 9.369369 deg   (record 9.369369)
+  residue  = 0.026026       (record 0.026026)
+  s        = 1.026026       (record 1.026026)
+  drift    = 0.00009 deg/plane/cycle; 1000-cycle cumulative = 0.090000 deg (cumulative, not per-cycle)
+  PASS: constant set reproduces from the basis.
+
+M-2 COHERENCE PSI (27 chambers, coupled on the basis):
+  Psi initial            = 0.000000
+  Psi minimum            = 0.000000
+  Psi final-window mean  = 1.000000
+  PASS: final-window Psi >= 0.999000 and above initial.
+
+M-4 IDENTICAL TASK, TWO ARMS:
+  Arm A (naive recompute):   3989088 ops, 0.064 s, 62571067 ops/s
+  Arm B (incremental field): 3989088 ops, 0.077 s, 51555986 ops/s
+  Final-phase agreement between arms: max difference 0.000000000 deg (tolerance 0.000001)
+  PASS: arms agree on the identical task.
+
+M-1 ENERGY (WattSeal is the instrument of record):
+  NOT MEASURED - no WattSeal readings supplied. No energy figure is stated.
+  (The +10 mW surplus claim is NOT TESTED by this test; it requires the physical device.)
+
+OVERALL: PASS (0 failure(s))

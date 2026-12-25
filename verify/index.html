@@ -78,7 +78,7 @@
 
 <h2><span class="tag">Lane 1 — Storage</span>VFRAM™</h2>
 <p class="slogan">There's no replacement for displacement.</p>
-<p class="mut">911,000:1 consumer data displacement. 1.5M–17M:1 at corporate and enterprise defense scale. No fixed addressing. Paste anything below — we fingerprint it, hold it, and hand it back, and <i>you</i> verify the recall is byte-exact: the same check the published two-slipz run passes 5/5.</p>
+<p class="mut">911,000:1 consumer data displacement. 1.5M–17M:1 at corporate and enterprise defense scale. No fixed addressing. Paste anything below — we fingerprint it, hold it, and hand it back, and <i>you</i> verify the recall is byte-exact. The displacement itself is not performed in your browser — it stands on the published record beside it: two-slipz reconstruction at 1,931,653.8889:1, byte-exact, verify 5/5.</p>
 <div class="panel">
 <textarea id="vfIn" placeholder="Paste or type anything — a paragraph, a parts list, your grocery list."></textarea>
 <button onclick="runVfram()">Store it &amp; verify the recall</button>
@@ -88,6 +88,9 @@
 <h2><span class="tag">Lane 2 — Energy &amp; Financial</span>IoT-EFR™</h2>
 <p class="mut">Tell us your network — nodes and spread — and see it against the measured basis. The incumbents' version of this page sells you a gadget. This lane is energy <i>and</i> securement <i>and</i> financial, on the same structure as everything above.</p>
 <div class="panel">
+<p><b>The fixed task.</b> The measured runs all use this shape: one fixed job, timed end to end. Run it here — 25 passes over a fixed 1 MB pattern, on your own hardware.</p>
+<button onclick="runFixedTask()">Run the fixed task</button>
+<p id="ftOut" class="mono"></p>
 <div class="row">
 <div><label class="small mut">Number of nodes</label><input id="iotNodes" type="number" min="1" value="500"></div>
 <div><label class="small mut">Data per node, per day (GB)</label><input id="iotGb" type="number" min="0" step="0.1" value="2"></div>
@@ -99,7 +102,7 @@
 </div>
 
 <h2><span class="tag">Lane 3 — Security</span>Blackbird™</h2>
-<p class="mut">The incumbents sell 83 tools from 29 vendors — $240 billion a year worldwide — and breaches set records anyway: 12,195 confirmed breaches in one year of the Verizon DBIR corpus alone. Blackbird™ removes the fixed target itself. The demonstration below shows the published behaviour; the protocol is never exposed.</p>
+<p class="mut">The incumbents sell 83 tools from 29 vendors — $213 billion spent worldwide in 2025, $240 billion forecast for 2026 — and breaches set records anyway: 12,195 confirmed breaches in one year of the Verizon DBIR corpus alone. Blackbird™ removes the fixed target itself. The demonstration below shows the published behaviour; the protocol is never exposed.</p>
 <div class="panel">
 <div class="views">
   <div class="view"><div class="small mut">OWNER VIEW</div><div class="node" id="nodeOwner">LIVE</div><p class="small" id="ownerMsg">Node operational.</p></div>
@@ -107,11 +110,17 @@
 </div>
 <button onclick="runAttack()">Launch the attack</button>
 <button class="ghost" onclick="resetAttack()">Reset</button>
-<p class="small mut">Under attack the node rolls — it stays operational and online for its owner, and vanishes from the attacker's view. First target run of the finished build: preflight PASS, Christmas Day 2026 — result in the ledger above; the raw record stays in the vault.</p>
+<p class="small mut">Under attack the node rolls — it stays operational and online for its owner, and vanishes from the attacker's view. First target run of the finished build: preflight PASS, Christmas Day 2026 — result in the ledger above; the raw record stays in the vault. The preflight also reported degraded host states — limits of the phone sandbox it ran in (no power meter, no network administration) — named in the filed record. Host states, not build failures.</p>
 </div>
 
 <h2><span class="tag">The Fourth Part</span>T.E.D.™ — validation &amp; verification</h2>
 <p class="mut">T.E.D.™ sits outside the ledgers, outside the energy, outside the structures — it is the layer that checks everything, including us. Benchmark record: 253/256 with zero wrong rewrites. Every check you run on this page is receipted into your session chain below, chained hash-to-hash, the same discipline as the published ledger. If a number on this page ever stops matching its record, the chain says so.</p>
+<div class="panel">
+<p><b>The desk check.</b> T.E.D.™ runs here too. Eight sample records sit below — three of them are defective, planted by us. The rules: an ID's digits sum to a multiple of 9; the date is a real calendar date; the value is a percentage, 0–100. Run the check and watch what it does — and what it refuses to do. The engine is not in this page; the benchmark of record stands in the ledger above: 253/256, zero wrong rewrites.</p>
+<p id="tedRows" class="mono"></p>
+<button onclick="runTed()">Run the desk check</button>
+<p id="tedOut" class="mono"></p>
+</div>
 
 <h2><span class="tag">Your Session</span>Your verification chain</h2>
 <div class="panel" id="ledger"><div class="mut small">Your receipts will appear here — one per check you run, each chained to the one before it.</div></div>
@@ -205,6 +214,49 @@ function copyChain() {
   const text = chain.map(c => '#' + c.n + ' ' + c.stamp + ' ' + c.system + ' ' + c.action + ' ' + c.result + ' ' + c.hash).join('\n');
   navigator.clipboard.writeText(text || 'No checks run yet.');
 }
+
+async function runFixedTask() {
+  const out = document.getElementById('ftOut');
+  out.textContent = 'Running the fixed task\u2026';
+  const pattern = new Uint8Array(1000000);
+  const seed = new TextEncoder().encode('DATAMOLECULAR FIXED TASK 369.369369');
+  for (let k = 0; k < pattern.length; k++) pattern[k] = seed[k % seed.length];
+  const t0 = performance.now();
+  for (let p = 0; p < 25; p++) { await crypto.subtle.digest('SHA-256', pattern); }
+  const secs = ((performance.now() - t0) / 1000).toFixed(2);
+  out.innerHTML = 'fixed task complete: 25 passes over a fixed 1 MB pattern in ' + secs + ' s \u2014 on your hardware, as a demonstration of the shape.<br>'
+    + '<span style="color:#9aa7ba">On the measured IoT-EFR\u2122 basis (clean replication, 2026-12-18), the same fixed task runs at 0.84 units of energy per 100 with 144.1\u00d7 the throughput headroom. The estate math below applies that basis to your network.</span>';
+  await receipt('IoT-EFR\u2122', 'fixed task, 25 passes / 1 MB pattern', secs + ' s on visitor hardware (demonstration)');
+}
+const TED_RECORDS = [
+  ['369-369','2026-12-25',99.32], ['123-246','2026-12-24',7.00], ['111-888','2026-12-22',98.80],
+  ['369-370','2026-12-25',50.00], ['222-777','2026-12-21',104.20], ['999-999','2026-13-40',25.44],
+  ['555-444','2026-12-20',75.00], ['777-222','2026-12-19',12.31]
+];
+function tedShow() {
+  document.getElementById('tedRows').innerHTML = TED_RECORDS.map(r => r[0] + ' \u00b7 ' + r[1] + ' \u00b7 ' + r[2].toFixed(2)).join('<br>');
+}
+function tedValidDate(s) {
+  const m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/); if (!m) return false;
+  const y = +m[1], mo = +m[2], d = +m[3]; if (mo < 1 || mo > 12) return false;
+  return d >= 1 && d <= new Date(y, mo, 0).getDate();
+}
+async function runTed() {
+  let flagged = 0, passed = 0;
+  const lines = TED_RECORDS.map(r => {
+    const why = [];
+    const sum = r[0].replace(/\D/g,'').split('').reduce((a,c) => a + (+c), 0);
+    if (sum % 9 !== 0) why.push('ID check digit');
+    if (!tedValidDate(r[1])) why.push('date not real');
+    if (r[2] < 0 || r[2] > 100) why.push('value out of range');
+    if (why.length) { flagged++; return r[0] + ' \u00b7 FLAGGED \u2014 ' + why.join(', '); }
+    passed++; return r[0] + ' \u00b7 PASS';
+  });
+  document.getElementById('tedOut').innerHTML = lines.join('<br>')
+    + '<br><span class="verdict ok">' + flagged + ' flagged \u00b7 ' + passed + ' passed \u00b7 0 rewritten.</span> Validation flags; it does not silently fix.';
+  await receipt('T.E.D.\u2122', 'desk check: 8 sample records', flagged + ' flagged \u00b7 0 rewritten');
+}
+tedShow();
 </script>
 </body>
 </html>

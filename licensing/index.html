@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DataMolecular™ — Pricing &amp; Licensing</title>
 <style>
-  :root { --bg:#0b0e13; --panel:#12161f; --line:#232b3a; --txt:#e8ecf3; --mut:#9aa7ba; --acc:#57d9a3; }
+  :root { --bg:#FFFFFF; --panel:#FFFFFF; --line:#cfdce9; --txt:#1A1A1A; --mut:#7C0A0A; --acc:#00CED1; }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:18px/1.5 "Fanwood Text",Georgia,"Times New Roman",serif; }
   .wrap { max-width:880px; margin:0 auto; padding:28px 18px 60px; }
   h1 { font-size:30px; margin:0 0 4px; letter-spacing:.2px; }
   h2 { font-size:21px; margin:30px 0 6px; border-top:1px solid var(--line); padding-top:22px; }
@@ -18,9 +18,35 @@
   .panel { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; margin:12px 0; }
   .price { font-size:20px; font-weight:700; color:var(--acc); }
   a { color:var(--acc); }
+
+.dm-banner{background:#FFD700;color:#1A1A1A;padding:.85rem 1.1rem;font-weight:600;line-height:1.5;border-bottom:3px solid #00509E;font-family:"Fanwood Text",Georgia,"Times New Roman",serif}
+.dm-nav{display:flex;align-items:center;gap:1rem;background:#FFFFFF;padding:.7rem 1.1rem;position:relative;z-index:60;border-bottom:2px solid #00509E;font-family:"Fanwood Text",Georgia,"Times New Roman",serif}
+.dm-brand{color:#00509E;font-weight:400;text-decoration:none;font-size:1.45rem;margin-right:auto;font-family:"Berkshire Swash","Fanwood Text",Georgia,serif}
+.dm-menu{position:relative}
+.dm-menu-btn{background:#00CED1;color:#FFFFFF;border:0;border-radius:8px;padding:.5rem .95rem;font:inherit;font-weight:700;cursor:pointer}
+.dm-menu-list{position:absolute;right:0;top:calc(100% + .45rem);background:#FFFFFF;border:1px solid #00509E;border-radius:10px;min-width:230px;padding:.4rem;box-shadow:0 14px 34px rgba(0,80,158,.22)}
+.dm-menu-list a{display:block;padding:.5rem .7rem;color:#00509E;text-decoration:none;border-radius:6px;font-weight:600}
+.dm-menu-list a:hover{background:#F0F0F0;color:#1A1A1A}
+.dm-artband{display:block;width:100%;height:150px;object-fit:cover;object-position:center 32%;border-bottom:3px solid #FFD700}
+
+h1,h2{font-family:"Berkshire Swash","Fanwood Text",Georgia,serif;color:#00509E}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Fanwood+Text:ital,wght@0,400;1,400&family=Kaushan+Script&display=swap" rel="stylesheet">
 </head>
 <body>
+<div class="dm-banner" role="note">A note from me: on December 25th, a systems glitch on my end failed to upload the new, up-to-date versions of these pages — including the correct verification records and ledger logs. What has been shown here since may have been out of date, and I apologize for any confusion that may have caused. The fault is mine. — Robert M. Gough, DataMolecular™</div>
+<nav class="dm-nav"><a class="dm-brand" href="https://datamolecular.com/">DataMolecular™</a><div class="dm-menu"><button type="button" class="dm-menu-btn" aria-haspopup="true" aria-expanded="false" onclick="dmToggle(this)">Pages ▾</button><div class="dm-menu-list" hidden>
+<a href="https://datamolecular.com/">Home</a>
+<a href="https://datamolecular.com/store/">Store</a>
+<a href="https://datamolecular.com/verify/">Verify</a>
+<a href="https://datamolecular.com/licensing/">Licensing</a>
+<a href="https://pilot.datamolecular.com/">Pilot</a>
+<a href="https://pilot.datamolecular.com/calculator">Pilot Calculator</a>
+<a href="https://pilot.datamolecular.com/status">Pilot Status</a>
+</div></div></nav>
+<img class="dm-artband" src="../assets-original/wireframe-wave.png" alt="" aria-hidden="true">
+<script>function dmToggle(b){var l=b.parentElement.querySelector('.dm-menu-list');var o=l.hidden;l.hidden=!o;b.setAttribute('aria-expanded',String(o));}document.addEventListener('click',function(e){if(!e.target.closest('.dm-menu')){document.querySelectorAll('.dm-menu-list').forEach(function(l){l.hidden=true;});}});</script>
+
 <div class="wrap">
 
 <p class="mut small">DATAMOLECULAR™ — PRICING &amp; LICENSING</p>

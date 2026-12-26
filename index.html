@@ -2,25 +2,49 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DataMolecular™</title>
 <style>
-:root{--blue:#071b4d;--deep:#04102e;--gold:#e8b84b;--silver:#d7dee8;--pink:#ff7ac8;--ink:#eef3fb;--mut:#aebbd2}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--deep);color:var(--ink)}
-nav{display:flex;gap:1.4rem;align-items:center;padding:1rem clamp(1rem,5vw,4rem);background:rgba(4,16,46,.92);position:sticky;top:0;z-index:5}
-nav b{font-size:1.15rem;margin-right:auto}nav a{color:var(--silver);text-decoration:none;font-weight:650}nav a:hover{color:var(--gold)}
-.hero{min-height:82vh;display:grid;align-items:end;padding:clamp(2rem,7vw,6rem);background:linear-gradient(90deg,rgba(4,16,46,.88),rgba(4,16,46,.25) 62%,transparent),url('../assets/helix-final-proof.webp') center/cover}
-.hero h1{font-size:clamp(2.6rem,7vw,6rem);line-height:.98;margin:.2rem 0;max-width:10ch}.hero p{font-size:clamp(1.05rem,2vw,1.35rem);color:var(--silver);max-width:38rem}
-.kicker{color:var(--pink);font-weight:800;letter-spacing:.16em;text-transform:uppercase}.cta{display:inline-block;background:var(--gold);color:#171106;font-weight:850;padding:.95rem 1.35rem;border-radius:999px;text-decoration:none}
-.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:#26365f}.strip div{background:#081a42;padding:1.3rem}.strip strong{display:block;font-size:1.65rem;color:white}.strip span{color:var(--mut);font-size:.9rem}
-section{padding:clamp(3rem,7vw,6rem)}h2{font-size:clamp(2rem,5vw,3.6rem);margin:.2rem 0 1rem}.lead{color:var(--mut);font-size:1.12rem;max-width:48rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:2rem}.card{background:linear-gradient(160deg,#0b2458,#071638);border:1px solid #263f78;border-radius:22px;padding:1.4rem}.icon{font-size:2rem}.card h3{margin:.7rem 0 .4rem}.card p{color:var(--mut);line-height:1.55}.card a{color:var(--gold);font-weight:750;text-decoration:none}
-.doors{background:linear-gradient(180deg,rgba(4,16,46,.9),rgba(4,16,46,.78) 45%,rgba(4,16,46,.94)),url('../assets/helix-two-waves-v3-landscape.webp') center/cover}
-.mean{background:radial-gradient(circle at 85% 10%,#173b86,transparent 36%),#061536}.tags{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2rem}.tags span{border:1px solid #3b5b9d;border-radius:999px;padding:.65rem 1rem;background:rgba(255,255,255,.04)}
-.collage{position:relative;max-width:56rem;margin:2.5rem 0 0}.collage img{display:block;width:72%;border-radius:24px}.collage img:last-child{width:46%;margin:-18% 0 0 auto;box-shadow:0 24px 70px rgba(0,0,0,.55)}
-.shop{background:#0a0f1d}.banner{background:#f5c518;color:#111;font-weight:900;text-align:center;padding:1rem;border-radius:14px;font-size:clamp(1rem,2.4vw,1.4rem)}
-.shop img{width:100%;border-radius:24px;margin-top:1.4rem;display:block}.hint{color:var(--mut);text-align:center;font-size:1.05rem}
-footer{padding:2rem clamp(1rem,5vw,4rem);color:var(--mut);border-top:1px solid #26365f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-@media(max-width:650px){nav{gap:.8rem;font-size:.9rem}.hero{min-height:72vh}}
-</style></head><body>
-<nav><b>DataMolecular™</b><a href="#home">Home</a><a href="#mean">What’s it Mean?</a><a href="/store/">Store</a><a href="/verify/">Verify</a><a href="/licensing/">Licensing</a><a href="#dropshop">The DropShop™ 🚧</a></nav>
+:root{--primary:#00509E;--gold:#FFD700;--ink:#1A1A1A;--teal:#00CED1;--maroon:#7C0A0A;--maroon2:#830A13;--paper:#FFFFFF;--accent-bg:#F0F0F0;--line:#cfdce9}
+*{box-sizing:border-box}body{margin:0;font-family:"Fanwood Text",Georgia,"Times New Roman",serif;background:var(--paper);color:var(--ink);font-size:18px;line-height:1.5}
+.dm-hero-img{width:100%;display:block}
+.hero{padding:clamp(2rem,6vw,4.5rem) clamp(2rem,7vw,6rem);background:#ffffff;color:var(--ink)}
+.hero h1{font-family:"Berkshire Swash","Fanwood Text",Georgia,serif;font-size:clamp(2.6rem,7vw,5.2rem);line-height:1.05;margin:.2rem 0;max-width:12ch;color:var(--primary)}.hero p{font-size:clamp(1.05rem,2vw,1.35rem);color:var(--ink);max-width:38rem}
+.kicker{color:var(--maroon);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.cta{display:inline-block;background:var(--teal);color:#ffffff;font-weight:700;padding:.95rem 1.35rem;border-radius:999px;text-decoration:none}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:var(--gold)}.strip div{background:var(--primary);padding:1.3rem}.strip strong{display:block;font-family:"Berkshire Swash","Fanwood Text",Georgia,serif;font-size:1.65rem;color:#ffffff}.strip span{color:var(--gold);font-size:.95rem}
+section{padding:clamp(3rem,7vw,6rem)}section .kicker{color:var(--maroon)}
+h2{font-family:"Berkshire Swash","Fanwood Text",Georgia,serif;font-size:clamp(2rem,5vw,3.4rem);margin:.2rem 0 1rem;color:var(--primary)}.lead{color:var(--maroon);font-size:1.15rem;max-width:48rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:2rem}.card{background:#ffffff;border:1px solid var(--line);border-radius:22px;padding:1.4rem}.icon{font-size:2rem}.card h3{font-family:"Berkshire Swash","Fanwood Text",Georgia,serif;margin:.7rem 0 .4rem;color:var(--primary)}.card p{color:var(--ink);line-height:1.55}.card a{color:var(--primary);font-weight:700;text-decoration:none}
+.doors{background:var(--accent-bg)}
+.shop{background:#ffffff}.banner{background:var(--gold);color:#1A1A1A;font-family:"Berkshire Swash","Fanwood Text",Georgia,serif;text-align:center;padding:1rem;border-radius:14px;font-size:clamp(1rem,2.4vw,1.4rem)}
+.shop img{width:100%;border-radius:24px;margin-top:1.4rem;display:block}.hint{color:var(--maroon);text-align:center;font-size:1.05rem}
+.dm-art2{max-width:950px;margin:2.4rem auto 0;padding:0 1rem}.dm-art2 img{width:100%;display:block;border-radius:18px;border:1px solid var(--line)}
+footer{padding:2rem clamp(1rem,5vw,4rem);color:var(--ink);border-top:2px solid var(--primary);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+footer a{color:var(--primary)}
+
+.dm-banner{background:#FFD700;color:#1A1A1A;padding:.85rem 1.1rem;font-weight:600;line-height:1.5;border-bottom:3px solid #00509E;font-family:"Fanwood Text",Georgia,"Times New Roman",serif}
+.dm-nav{display:flex;align-items:center;gap:1rem;background:#FFFFFF;padding:.7rem 1.1rem;position:relative;z-index:60;border-bottom:2px solid #00509E;font-family:"Fanwood Text",Georgia,"Times New Roman",serif}
+.dm-brand{color:#00509E;font-weight:400;text-decoration:none;font-size:1.45rem;margin-right:auto;font-family:"Berkshire Swash","Fanwood Text",Georgia,serif}
+.dm-menu{position:relative}
+.dm-menu-btn{background:#00CED1;color:#FFFFFF;border:0;border-radius:8px;padding:.5rem .95rem;font:inherit;font-weight:700;cursor:pointer}
+.dm-menu-list{position:absolute;right:0;top:calc(100% + .45rem);background:#FFFFFF;border:1px solid #00509E;border-radius:10px;min-width:230px;padding:.4rem;box-shadow:0 14px 34px rgba(0,80,158,.22)}
+.dm-menu-list a{display:block;padding:.5rem .7rem;color:#00509E;text-decoration:none;border-radius:6px;font-weight:600}
+.dm-menu-list a:hover{background:#F0F0F0;color:#1A1A1A}
+.dm-artband{display:block;width:100%;height:150px;object-fit:cover;object-position:center 32%;border-bottom:3px solid #FFD700}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Fanwood+Text:ital,wght@0,400;1,400&family=Kaushan+Script&display=swap" rel="stylesheet">
+</head><body>
+<div class="dm-banner" role="note">A note from me: on December 25th, a systems glitch on my end failed to upload the new, up-to-date versions of these pages — including the correct verification records and ledger logs. What has been shown here since may have been out of date, and I apologize for any confusion that may have caused. The fault is mine. — Robert M. Gough, DataMolecular™</div>
+<nav class="dm-nav"><a class="dm-brand" href="https://datamolecular.com/">DataMolecular™</a><div class="dm-menu"><button type="button" class="dm-menu-btn" aria-haspopup="true" aria-expanded="false" onclick="dmToggle(this)">Pages ▾</button><div class="dm-menu-list" hidden>
+<a href="https://datamolecular.com/">Home</a>
+<a href="https://datamolecular.com/store/">Store</a>
+<a href="https://datamolecular.com/verify/">Verify</a>
+<a href="https://datamolecular.com/licensing/">Licensing</a>
+<a href="https://pilot.datamolecular.com/">Pilot</a>
+<a href="https://pilot.datamolecular.com/calculator">Pilot Calculator</a>
+<a href="https://pilot.datamolecular.com/status">Pilot Status</a>
+</div></div></nav>
+<script>function dmToggle(b){var l=b.parentElement.querySelector('.dm-menu-list');var o=l.hidden;l.hidden=!o;b.setAttribute('aria-expanded',String(o));}document.addEventListener('click',function(e){if(!e.target.closest('.dm-menu')){document.querySelectorAll('.dm-menu-list').forEach(function(l){l.hidden=true;});}});</script>
+
+
+<img class="dm-hero-img" src="assets-original/wireframe-wave.png" alt="">
 <header class="hero" id="home"><div><div class="kicker">Harmonic Fundamental Physics Unites.</div><h1>Computing Done Right.</h1><p>Measured storage and serving results, proven on the customer’s own metering. Outputs only. No adjectives doing the work of numbers.</p><a class="cta" href="https://pilot.datamolecular.com">Start a seven-day pilot</a></div></header>
 <div class="strip">
 <div><strong>50,014.3158:1</strong><span>8-pole store · N=58 · integrity 441/441</span></div>
@@ -28,6 +52,7 @@ footer{padding:2rem clamp(1rem,5vw,4rem);color:var(--mut);border-top:1px solid #
 <div><strong>137.3×</strong><span>Data served on 7% less total charge · identical 1,560.0-second window</span></div>
 <div><strong>99.32% less</strong><span>Charge per unit of work · matched-work basis</span></div>
 </div>
+<figure class="dm-art2"><img src="assets-original/collage-head.jpg" alt=""></figure>
 <section class="doors"><div class="kicker">Home</div><h2>Current doors. Coming doors.</h2><p class="lead">Each product carries its own door. Live means live; construction means construction.</p>
 <div class="grid">
 <article class="card"><div class="icon">⚡</div><h3>IoT-EFR™</h3><p>Energy results measured where the work happens. Seven-day pilots, proven on your own metering.</p><a href="https://pilot.datamolecular.com">Enter the pilot →</a></article>
@@ -35,15 +60,13 @@ footer{padding:2rem clamp(1rem,5vw,4rem);color:var(--mut);border-top:1px solid #
 <article class="card"><div class="icon">🗄️</div><h3>Cache’sVault™</h3><p>Layered storage measured at 911,805.2174:1 in repeated test runs.</p><a href="https://pilot.datamolecular.com/calculator">Run the calculator →</a></article>
 <article class="card"><div class="icon">🧠</div><h3>VFRAM™</h3><p>Storage and serving as a system, licensed by measured result — not by promise.</p><a href="https://pilot.datamolecular.com">See the pilot →</a></article>
 <article class="card"><div class="icon">🔊</div><h3>PasteRead™</h3><p>Paste text. Press one button. Hear it read aloud. No account, no retention.</p><a href="https://pasteread.ca">Open PasteRead™ →</a></article>
-<article class="card"><div class="icon">🧹</div><h3>Clean Exit File™</h3><p>A clean, complete exit package, ready to use on download.</p><a href="#mean">What’s it mean? →</a></article>
-<article class="card"><div class="icon">🕶️</div><h3>Shadowbox™</h3><p>An in-page telemetry scrambler, stated exactly as that.</p><a href="#dropshop">Under construction →</a></article>
+<article class="card"><div class="icon">🧹</div><h3>Clean Exit File™</h3><p>A clean, complete exit package, ready to use on download.</p><a href="/store/">In the store →</a></article>
+<article class="card"><div class="icon">🕶️</div><h3>Shadowbox™</h3><p>An in-page telemetry scrambler, stated exactly as that.</p><a href="#dropshop">Find the door →</a></article>
 </div></section>
-<section class="mean" id="mean"><div class="kicker">What’s it Mean?</div><h2>The depth door.</h2><p class="lead">The systems, the projected capabilities, the advances in other fields — and the man behind them. The depth pages — Manifesto, Promise to Humanity, About Me — carry Bob’s own words when he puts them there; nothing is invented in his name. The working doors are the <a href="/store/">store</a>, the <a href="/verify/">verify page</a>, and the <a href="/licensing/">licensing terms</a>.</p>
-<div class="tags"><span>DataMolecularOS™</span><span>DMNV2™</span><span>Wavefield Computation / SSOS™</span><span>THESIS-39™</span><span>AetheriumOS™</span><span>AGI</span><span>Physical systems</span><span>Virtual systems</span><span>Combinations</span><span>Metamaterials Cookbook</span><span>Contact: <a href="mailto:RMG@DataMolecular.com">RMG@DataMolecular.com</a></span></div>
-<div class="collage"><img src="../assets/triad-background.webp" alt="Three luminous strands rising in an open spiral" loading="lazy"><img src="../assets/dwight-monad.webp" alt="Two strands winding together and closing into one ring" loading="lazy"></div></section>
+
 <section class="shop" id="dropshop"><div class="banner">Active construction site. PPE required at all times including 🥾🦺🚭</div>
 <h2>The DropShop™ 🚧</h2><p class="lead">An enormous build, still going up. Snippet hints only — what it may be as a whole, and nothing more. One door stands apart from the administration, behind the tape. Whatever was in there got out.</p>
-<img src="../assets/dropshop-teds-door-realistic.webp" alt="The DropShop under construction, with Ted’s Office door clawed and cracked behind caution tape">
+<img src="../assets/dropshop-teds-door-realistic.webp" alt="The DropShop, with Ted’s Office door clawed and cracked behind caution tape">
 <p class="hint">🌀 &nbsp; 🔐 &nbsp; ⚡ &nbsp; ❓ &nbsp; 🗝️</p></section>
 <footer><span>© 2026 DataMolecular™ · 1555585 B.C. LTD. All rights reserved.</span><span>Trade secret · Patent pending CA 3284669</span><span><a href="mailto:RMG@DataMolecular.com">RMG@DataMolecular.com</a></span></footer>
 </body></html>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DataMolecular™ — Verify It Yourself</title>
 <style>
-  :root { --bg:#FFFFFF; --panel:#FFFFFF; --line:#cfdce9; --txt:#1A1A1A; --mut:#7C0A0A; --acc:#00CED1; --warn:#830A13; }
+  :root { --bg:#2E86DE; --panel:#1B5FBF; --line:rgba(255,255,255,0.45); --txt:#FFFFFF; --mut:#EAF3FF; --acc:#FFD700; --warn:#EAF3FF; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--txt); font:18px/1.5 "Fanwood Text",Georgia,"Times New Roman",serif; }
   .wrap { max-width:880px; margin:0 auto; padding:28px 18px 60px; }
@@ -21,35 +21,37 @@
   .cell b { display:block; margin-bottom:2px; }
   table { width:100%; border-collapse:collapse; font-size:14px; }
   td, th { border-bottom:1px solid var(--line); padding:7px 6px; text-align:left; vertical-align:top; }
-  th { color:var(--mut); font-weight:600; }
+  th { background:#1B5FBF; color:#FFFFFF; font-weight:600; }
   .mono { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.5px; word-break:break-all; }
-  textarea, input, select { width:100%; background:#ffffff; color:var(--txt); border:1px solid var(--line); border-radius:8px; padding:10px; font:inherit; }
+  textarea, input, select { width:100%; background:#ffffff; color:#1A1A1A; border:1px solid var(--line); border-radius:8px; padding:10px; font:inherit; }
   textarea { min-height:90px; }
   .row { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
-  button { background:var(--acc); color:#ffffff; border:0; border-radius:8px; padding:11px 16px; font:inherit; font-weight:700; cursor:pointer; margin:8px 6px 4px 0; }
+  button { background:var(--acc); color:#08294D; border:0; border-radius:8px; padding:11px 16px; font:inherit; font-weight:700; cursor:pointer; margin:8px 6px 4px 0; }
   button.ghost { background:transparent; color:var(--acc); border:1px solid var(--acc); }
   .verdict { font-weight:700; }
-  .ok { color:var(--acc); } .bad { color:#830A13; }
+  .ok { color:var(--acc); } .bad { color:#EAF3FF; }
   #ledger { max-height:260px; overflow:auto; }
   #ledger div { border-bottom:1px solid var(--line); padding:6px 2px; }
   .views { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  .view { background:#F0F0F0; border:1px solid var(--line); border-radius:8px; min-height:120px; padding:12px; position:relative; overflow:hidden; }
+  .view { background:rgba(255,255,255,0.08); border:1px solid var(--line); border-radius:8px; min-height:120px; padding:12px; position:relative; overflow:hidden; }
   .node { width:54px; height:54px; border:2px solid var(--acc); border-radius:50%; margin:14px auto; display:flex; align-items:center; justify-content:center; font-size:11px; color:var(--acc); transition:opacity .5s, transform .5s; }
   .gone { opacity:0; transform:translateX(70px) rotate(40deg); }
   a { color:var(--acc); }
   .slogan { font-size:19px; font-weight:700; }
 
-.dm-banner{background:#FFD700;color:#1A1A1A;padding:.85rem 1.1rem;font-weight:600;line-height:1.5;border-bottom:3px solid #00509E;font-family:"Fanwood Text",Georgia,"Times New Roman",serif}
-.dm-nav{display:flex;align-items:center;gap:1rem;background:#FFFFFF;padding:.7rem 1.1rem;position:relative;z-index:60;border-bottom:2px solid #00509E;font-family:"Fanwood Text",Georgia,"Times New Roman",serif}
-.dm-brand{color:#00509E;font-weight:400;text-decoration:none;font-size:1.45rem;margin-right:auto;font-family:"Berkshire Swash","Fanwood Text",Georgia,serif}
+.dm-banner{background:#FFD700;color:#08294D;padding:.85rem 1.1rem;font-weight:600;line-height:1.5;border-bottom:3px solid #1B5FBF;font-family:"Fanwood Text",Georgia,"Times New Roman",serif}
+.dm-nav{display:flex;align-items:center;gap:1rem;background:#1B5FBF;padding:.7rem 1.1rem;position:relative;z-index:60;border-bottom:2px solid #FFD700;font-family:"Fanwood Text",Georgia,"Times New Roman",serif}
+.dm-brand{color:#FFD700;font-weight:400;text-decoration:none;font-size:1.45rem;margin-right:auto;font-family:"Berkshire Swash","Fanwood Text",Georgia,serif}
 .dm-menu{position:relative}
-.dm-menu-btn{background:#00CED1;color:#FFFFFF;border:0;border-radius:8px;padding:.5rem .95rem;font:inherit;font-weight:700;cursor:pointer}
-.dm-menu-list{position:absolute;right:0;top:calc(100% + .45rem);background:#FFFFFF;border:1px solid #00509E;border-radius:10px;min-width:230px;padding:.4rem;box-shadow:0 14px 34px rgba(0,80,158,.22)}
-.dm-menu-list a{display:block;padding:.5rem .7rem;color:#00509E;text-decoration:none;border-radius:6px;font-weight:600}
-.dm-menu-list a:hover{background:#F0F0F0;color:#1A1A1A}
+.dm-menu-btn{background:#FFD700;color:#08294D;border:0;border-radius:8px;padding:.5rem .95rem;font:inherit;font-weight:700;cursor:pointer}
+.dm-menu-list{position:absolute;right:0;top:calc(100% + .45rem);background:#1B5FBF;border:1px solid rgba(255,255,255,0.45);border-radius:10px;min-width:230px;padding:.4rem;box-shadow:0 14px 34px rgba(8,41,77,.45)}
+.dm-menu-list a{display:block;padding:.5rem .7rem;color:#FFFFFF;text-decoration:none;border-radius:6px;font-weight:600}
+.dm-menu-list a:hover{background:rgba(255,255,255,0.15);color:#FFFFFF}
 .dm-artband{display:block;width:100%;height:150px;object-fit:cover;object-position:center 32%;border-bottom:3px solid #FFD700}
 
-h1,h2{font-family:"Berkshire Swash","Fanwood Text",Georgia,serif;color:#00509E}
+h1,h2{font-family:"Berkshire Swash","Fanwood Text",Georgia,serif;color:#FFD700}
+tr:nth-child(even) td{background:rgba(255,255,255,0.08)}
+a:hover{text-decoration:underline}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Fanwood+Text:ital,wght@0,400;1,400&family=Kaushan+Script&display=swap" rel="stylesheet">
 </head>
@@ -69,7 +71,7 @@ h1,h2{font-family:"Berkshire Swash","Fanwood Text",Georgia,serif;color:#00509E}
 
 <div class="wrap">
 
-<p class="mut small">DATAMOLECULAR™ — CHRISTMAS DAY, 2026</p>
+<p class="mut small">DATAMOLECULAR™ — VERIFICATION LEDGER · THROUGH DECEMBER 27, 2026</p>
 <h1>Don't believe us. Check for yourself.</h1>
 <p>One structure, four parts. Three lanes on a single foundation — <b>no fixed addressing</b>, states located by resonance, not address — and a fourth layer that verifies all of it from outside. Everything on this page is a result you can check with your own hands. Nothing here asks for your trust.</p>
 
@@ -92,7 +94,7 @@ h1,h2{font-family:"Berkshire Swash","Fanwood Text",Georgia,serif;color:#00509E}
 <tr><td>VFRAM™ native store — smoke run</td><td>1,335,470-byte payload retrieved <b>byte-exact, 3/3</b>; store verify 3/3 passed</td><td>2026-12-27; run record hash-sealed and FreeTSA-stamped</td></tr>
 <tr><td>Zetta™ structural test — re-run</td><td><b>PASS</b> on Windows — invariants identical to the three-platform record (c = 0.050394441, Ψ = 1.000000, arms in exact agreement)</td><td>2026-12-27; energy NOT MEASURED by this test</td></tr>
 <tr><td>Compression chain — re-run</td><td>Every stage gate matched; December's ratios reproduced <b>exact</b>; <b>36,112 integrity checks, 0 failures</b>. The run's Python store leg retrieved 0/3 — superseded by the native store runs above</td><td>2026-12-27</td></tr>
-<tr><td>IoT-EFR™ three-tier live UDP — re-run</td><td><b>PASS</b>: 30 frames stored contiguous, region rollups reconcile, AEAD byte-exact, one-bit tamper rejected; attested ΔE <b>25.013342 J</b></td><td>2026-12-26</td></tr>
+<tr><td>IoT-EFR™ three-tier live UDP — re-run</td><td><b>PASS</b>: 30 frames stored contiguous, region rollups reconcile, AEAD byte-exact, one-bit tamper rejected; attested ΔE <b>25.013342 J</b></td><td>2026-12-27</td></tr>
 <tr><td>Zetta™ structural test</td><td>PASS on Windows, Ubuntu/WSL and Termux/Android — identical invariants on all three</td><td>2026-12-24 / 2026-12-25; energy NOT MEASURED by this test</td></tr>
 <tr><td>Blackbird™ finished build</td><td>First target run: preflight exit 0 on Termux/proot, package hash verified before unpacking</td><td>2026-12-25; preflight only — not a live deployment</td></tr>
 <tr><td>Two-slipz reconstruction</td><td><b>1,931,653.8889 : 1</b> at L-1 — ShiftZ™ rebuilt byte-exact from two slipz alone, verify 5/5. A single slipz wrote zero.</td><td>Measured, three clean reproductions, 2026-12-22</td></tr>
